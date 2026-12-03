@@ -752,3 +752,28 @@ body,
   letter-spacing: 0 !important;
 }
 
+
+/* ===== ENLACE AL REPOSITORIO (cabecera y menú móvil) =====
+   Sin esto Material usa el índigo por defecto en el fondo de
+   .md-nav__source y en el outline de foco de .md-source */
+.md-source:focus-visible {
+  outline: 2px solid var(--vj-tinta) !important;
+  outline-offset: 2px !important;
+}
+
+.md-nav__source {
+  background-color: var(--vj-verde) !important;
+  color: var(--vj-tinta) !important;
+  border-top: var(--vj-borde) !important;
+  border-bottom: var(--vj-borde) !important;
+}
+
+[data-md-color-scheme="slate"] .md-source:focus-visible {
+  outline-color: var(--vj-amarillo) !important;
+}
+
+[data-md-color-scheme="slate"] .md-nav__source {
+  background-color: #0D110F !important;
+  color: #E6ECE9 !important;
+  border-color: #000 !important;
+}
