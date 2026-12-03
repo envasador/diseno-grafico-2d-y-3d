@@ -32,8 +32,6 @@ Todo se hace en una sesión de clase, en el archivo de Figma de tu estudio, en t
 
 **3. Puesta en común.** Cada estudio lee las fichas B que le han hecho y cuenta en tres minutos **los tres cambios de arte** que haría si tuviera una semana más. Esos tres cambios se apuntan al final de vuestra ficha A.
 
-Si no participaste en la jam, tu ficha A es de un juego de la [página de la jam](https://itch.io/jam/game-off-2026/entries) que se parezca a lo que haría un equipo de clase.
-
 ### La tabla de las fichas
 
 Una fila por criterio. En cada una, una nota del 1 al 5 para el juego y una observación con su captura.
