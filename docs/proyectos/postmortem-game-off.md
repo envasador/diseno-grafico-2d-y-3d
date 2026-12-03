@@ -1,6 +1,6 @@
 # Actividad · Postmortem de arte de la Game Off
 
-La Game Off cerró el 1 de diciembre y vuestro juego ya está en itch.io. Seguramente con algún sprite que pedía dos frames más y un menú hecho la última noche. Es lo normal. Hoy vamos a mirarlo con calma.
+La Game Off cerró el 1 de diciembre y vuestro juego ya está en itch.io. Seguramente con algún sprite que pedía dos frames más y un menú hecho la última noche. Es lo normal. Ahora que han pasado unos días, toca mirarlo con calma.
 
 ## Qué es un postmortem
 
@@ -24,7 +24,7 @@ Vas a rellenar **dos fichas**. Las dos tienen la misma tabla, pero cada una es d
 | **Quién la hace** | El equipo | Tú solo |
 | **Qué lleva además de la tabla** | Qué queríais hacer, qué os dio tiempo y por qué, y vuestros tres cambios | Lo mejor de su arte y el cambio que más lo mejoraría |
 
-Todo se hace hoy, en el archivo de Figma de tu estudio, en tres pasos.
+Todo se hace en una sesión de clase, en el archivo de Figma de tu estudio, en tres pasos.
 
 **1. Ficha A, en equipo.** Poned la biblia de arte (o el concept de la jam) al lado del juego y apuntad **qué queríais hacer, qué os dio tiempo y por qué**. Después rellenad la tabla con vuestro juego. Cada uno indica qué parte del arte hizo.
 
