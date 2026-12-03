@@ -38,15 +38,15 @@ Una fila por criterio. En cada una, una nota del 1 al 5 para el juego y una obse
 
 | Criterio | Qué miras |
 |---|---|
-| RA1.f · Estilo | ¿Todo parece del mismo juego? ¿Puedes describir el estilo en una frase? |
-| RA1.c · Silueta y color | ¿El personaje se distingue del fondo? ¿El color ayuda a saber qué es importante o peligroso? |
-| RA1.d · Personajes y objetos | ¿Se reconoce al personaje? ¿Distingues de un vistazo enemigos, objetos y peligros? |
-| RA1.e · Escenarios | ¿El escenario sitúa al personaje en su mundo? ¿Distingues lo que es suelo de lo que es decoración? |
-| RA2.d · Composición e interfaz | ¿El HUD y los menús se leen bien? ¿Tapan la acción en algún momento? |
-| RA2.f · Escala | ¿Todo se ve nítido a pantalla completa? ¿Hay elementos a una escala que no casa con el resto? |
-| RA2.g · Título y textos | ¿El título está trabajado como imagen, con el estilo del juego? ¿Las fuentes encajan? |
-| RA3.b · Técnica 2D | ¿Qué técnica usa el juego y en qué se diferencia de la vuestra? |
-| RA3.c · Movimientos | ¿Qué hace el personaje? ¿Qué animaciones tiene y cuáles echas en falta? |
+| **RA1.c** Se han aplicado las técnicas para el desarrollo del arte. | ¿El personaje se distingue del fondo? ¿El color ayuda a saber qué es importante o peligroso? |
+| **RA1.d** Se han diseñado personajes y objetos. | ¿Se reconoce al personaje? ¿Distingues de un vistazo enemigos, objetos y peligros? |
+| **RA1.e** Se han diseñado fondos y escenarios. | ¿El escenario sitúa al personaje en su mundo? ¿Distingues lo que es suelo de lo que es decoración? |
+| **RA1.f** Se ha valorado qué estilo artístico usar para el juego. | ¿Todo parece del mismo juego? ¿Puedes describir el estilo en una frase? |
+| **RA2.d** Se han creado composiciones avanzadas. | ¿El HUD y los menús se leen bien? ¿Tapan la acción en algún momento? |
+| **RA2.f** Se ha definido la escala y optimización de las imágenes. | ¿Todo se ve nítido a pantalla completa? ¿Hay elementos a una escala que no casa con el resto? |
+| **RA2.g** Se han generado fuentes de texto mediante imágenes. | ¿El título está trabajado como imagen, con el estilo del juego? ¿Las fuentes encajan? |
+| **RA3.b** Se han identificado las diferentes técnicas de diseño artístico estableciendo sus diferencias. | ¿Qué técnica usa el juego y en qué se diferencia de la vuestra? |
+| **RA3.c** Se ha definido la secuencia de los tipos de movimientos de personajes y objetos del juego. | ¿Qué hace el personaje? ¿Qué animaciones tiene y cuáles echas en falta? |
 
 Si el juego no tiene algo (no hay título trabajado, por ejemplo), lo dices y pasas a la fila siguiente.
 
@@ -82,6 +82,10 @@ Un juego 2.5D mezcla 2D y 3D. Puede verse de lado pero tener todo modelado en 3D
 | RA3.b · Técnica 2D | ¿Qué le permitió el 3D que vuestro juego no tiene (cámara que se mueve, luz, profundidad)? ¿Qué le costó? |
 
 En un 2.5D, **fíjate sobre todo en si el 2D y el 3D casan entre sí y en la profundidad**. Es donde estos juegos aciertan o fallan.
+
+## Entrega
+
+Las dos fichas se entregan en **la tarea de Moodle**, que estará abierta la semana que viene con su fecha y hora de entrega. Sube el enlace al archivo de Figma de tu estudio, compartido conmigo **en modo editor**, y comprueba que están tu ficha A (la del equipo) y tu ficha B. Aunque la ficha A sea de equipo, **cada persona la sube en su propia tarea**, igual que en el resto de [entregas del módulo](index.md#normas-comunes-de-entrega).
 
 ## Cómo se evalúa
 
