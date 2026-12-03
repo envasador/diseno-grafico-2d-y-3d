@@ -43,6 +43,22 @@ Una fila por criterio. Para cada uno, una nota del 1 al 5 y una observación con
 
 Si el juego no tiene algo (no hay fondos, por ejemplo), lo dices y pasas a la fila siguiente.
 
+### Si te toca un juego 2.5D
+
+Un juego 2.5D mezcla 2D y 3D. Puede ser un juego que se ve de lado pero tiene todo modelado en 3D (como *Donkey Kong Country: Tropical Freeze*), o uno con personajes dibujados que se mueven por un escenario 3D (como *Octopath Traveler* o *Paper Mario*). La ficha es la misma, pero en algunas filas cambia lo que hay que mirar:
+
+| Criterio | Qué miras en un 2.5D |
+|---|---|
+| RA1.f · Estilo | ¿El 2D y el 3D parecen del mismo juego? ¿La luz del escenario afecta también a los sprites, o se ven pegados encima? |
+| RA3.a · Personajes | ¿El personaje se lee bien cuando la cámara se aleja o gira? |
+| RA3.c y RA3.d · Animaciones | Si son sprites, ¿tienen varias direcciones o solo perfil? ¿Se nota cuando el personaje gira? |
+| RA3.e y RA3.f · Nivel | Si el nivel está hecho con piezas 3D, ¿encajan entre sí? ¿Se repiten mucho? ¿Distingues lo que está en el plano de juego de lo que está delante o detrás? |
+| RA3.g · Perspectiva | ¿Se entiende la profundidad? ¿Calculas bien dónde vas a caer en un salto? ¿Los sprites se ven de canto en algún momento? |
+| RA3.h · Fondos | ¿Las capas lejanas pierden contraste como en un fondo pintado? ¿Hay objetos en primer plano que tapan la acción? |
+| RA3.b · Técnica | ¿Qué le permitió el 3D que vuestro juego no tiene (cámara que se mueve, luz, profundidad)? ¿Qué le costó? |
+
+En un 2.5D, **fíjate sobre todo en si el 2D y el 3D casan entre sí y en la perspectiva**. Es donde estos juegos aciertan o fallan.
+
 ### Cómo escribir una observación
 
 "El personaje está guapo" es muy amable, pero no le sirve a nadie. Cada observación tiene que decir **lo que ves, por qué pasa y qué harías**. Por ejemplo: *el personaje se pierde sobre el fondo de la cueva (captura). Los dos son marrones muy parecidos, así que la [silueta](../concept/siluetas.md) no se despega. Aclarando el fondo o poniéndole un contorno oscuro se arreglaría.*
