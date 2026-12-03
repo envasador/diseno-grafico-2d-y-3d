@@ -9,6 +9,14 @@ A lo largo del curso harás **cuatro proyectos**. El primero está dedicado por 
 | Proyecto 2 · Arte 3D (próximamente) | RA4 | Escena 3D con personaje riggeado y animado, exportada al motor |
 | Proyecto 3 · Cinemática (próximamente) | RA5 | Cinemática de tu escena con varios planos, iluminación y cámara de juego |
 
+## Actividades
+
+Además de los proyectos, durante el curso hay actividades más cortas ligadas a las jams en las que participa el grupo.
+
+| Actividad | Criterio | Lo que produces |
+|---|---|---|
+| [Postmortem de la Game Off](postmortem-game-off.md) | RA3.b | Análisis del arte de vuestro juego de la jam, del de otros estudios y de un juego externo, con un plan de cambios post-jam |
+
 ## El concept: un proyecto propio y un arranque breve en los demás
 
 El RA1 (el proceso creativo del arte conceptual) y el RA2 (la ilustración y la composición) se evalúan **enteros en el Proyecto 0**. Ahí tienes tiempo para recorrer el proceso de la pestaña [Concept](../concept/index.md) con calma y para equivocarte, que es parte del método.

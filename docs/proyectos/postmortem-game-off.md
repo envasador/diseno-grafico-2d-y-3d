@@ -1,4 +1,4 @@
-# UT2.11 Postmortem de arte de la Game Off
+# Actividad · Postmortem de arte de la Game Off
 
 La Game Off terminó el 1 de diciembre. Treinta días, un tema (**SHIFT**) y un juego subido a itch.io con el reloj en contra, probablemente con algún sprite a medio animar y un menú que se hizo la última noche. Ahora toca la parte que los estudios profesionales nunca se saltan: el **postmortem**.
 
@@ -35,22 +35,22 @@ Es lo primero que percibe un jugador y lo último que se suele revisar en una ja
 - ¿Puedes describir el [estilo](../concept/estilos-artisticos.md) del juego en una frase? Si no puedes, probablemente el juego tampoco lo tiene claro.
 - ¿La [paleta](../concept/color.md) es coherente en todas las pantallas, o hay elementos que parecen sacados de otro juego?
 - ¿Se nota qué assets hizo cada persona, o cuáles vienen de un pack descargado? Si hay assets externos, ¿se han adaptado a la paleta y al tamaño del resto?
-- En pixel art, ¿todos los elementos comparten el mismo tamaño de píxel? Un sprite escalado al doble junto a un tile a tamaño original hace que convivan píxeles grandes y pequeños en la misma pantalla (la comunidad lo llama *mixels*), y el ojo lo detecta aunque no sepa explicarlo. Repasa el apartado de [tamaño de la imagen](03-tamano-de-la-imagen.md).
+- En pixel art, ¿todos los elementos comparten el mismo tamaño de píxel? Un sprite escalado al doble junto a un tile a tamaño original hace que convivan píxeles grandes y pequeños en la misma pantalla (la comunidad lo llama *mixels*), y el ojo lo detecta aunque no sepa explicarlo. Repasa el apartado de [tamaño de la imagen](../ut2/03-tamano-de-la-imagen.md).
 
 ### Personajes y animación
 
 - ¿El personaje se lee **a su tamaño real en pantalla**, sobre los fondos reales del juego? Haz la prueba de la silueta con una captura.
 - ¿Los enemigos, los objetos que se recogen y los peligros se distinguen entre sí de un vistazo?
-- ¿Qué animaciones tiene? ¿Hay [idle](06-animacion-de-espera.md), o el personaje se queda congelado cuando sueltas el mando?
-- ¿El [walking cycle](07-walking-cycle.md) encaja con la velocidad a la que se desplaza el personaje, o patina sobre el suelo?
-- ¿El [ataque](08-animacion-de-ataque.md) tiene anticipación y peso? ¿Notas el golpe cuando conecta?
-- ¿Qué [principios de animación](05-principios-de-animacion.md) se aplican bien y cuáles se echan en falta?
+- ¿Qué animaciones tiene? ¿Hay [idle](../ut2/06-animacion-de-espera.md), o el personaje se queda congelado cuando sueltas el mando?
+- ¿El [walking cycle](../ut2/07-walking-cycle.md) encaja con la velocidad a la que se desplaza el personaje, o patina sobre el suelo?
+- ¿El [ataque](../ut2/08-animacion-de-ataque.md) tiene anticipación y peso? ¿Notas el golpe cuando conecta?
+- ¿Qué [principios de animación](../ut2/05-principios-de-animacion.md) se aplican bien y cuáles se echan en falta?
 
 ### Escenarios
 
-- ¿Personaje y escenario comparten la misma [vista](09-escenarios-2d.md#primero-la-perspectiva)? ¿Hay elementos dibujados en otra perspectiva?
-- ¿Se ven las costuras del [tileset](04-tiles-y-sprite-sheets.md)? ¿Se nota la repetición de un mismo tile?
-- ¿Hay [fondos o parallax](09-escenarios-2d.md#fondos-y-parallax)? ¿Aportan profundidad o compiten con el primer plano?
+- ¿Personaje y escenario comparten la misma [vista](../ut2/09-escenarios-2d.md#primero-la-perspectiva)? ¿Hay elementos dibujados en otra perspectiva?
+- ¿Se ven las costuras del [tileset](../ut2/04-tiles-y-sprite-sheets.md)? ¿Se nota la repetición de un mismo tile?
+- ¿Hay [fondos o parallax](../ut2/09-escenarios-2d.md#fondos-y-parallax)? ¿Aportan profundidad o compiten con el primer plano?
 - ¿Distingues siempre **qué es suelo jugable y qué es decoración**? Si alguna vez has saltado a una plataforma que resultó ser fondo, ahí tienes una observación.
 
 ### Interfaz y HUD
@@ -117,11 +117,11 @@ Cada estudio recibe las fichas que han hecho sobre su juego y las lee antes de l
 - Con qué crítica no están de acuerdo y por qué (también vale, siempre que se argumente).
 - **Los tres cambios de arte** que harían en una versión post-jam, ordenados de más a menos importantes y con una estimación del tiempo que costaría cada uno.
 
-Ese plan de tres cambios es un buen punto de partida si seguís con el juego en el [Proyecto 1](../proyectos/proyecto-2d.md). Si queréis subir una versión post-jam a itch.io, esperad a que terminen las votaciones el 1 de enero.
+Ese plan de tres cambios es un buen punto de partida si seguís con el juego en el Proyecto 1 · Arte 2D. Si queréis subir una versión post-jam a itch.io, esperad a que terminen las votaciones el 1 de enero.
 
 ## Entrega
 
-Entrega un archivo de Figma siguiendo las [normas comunes](../proyectos/index.md#normas-comunes-de-entrega) de los proyectos, con esta estructura:
+Entrega un archivo de Figma siguiendo las [normas comunes](index.md#normas-comunes-de-entrega) de los proyectos, con esta estructura:
 
 - **Portada** en una página separada, con tu nombre y el de tu estudio.
 - **Página de la Fase 1**, con la tabla de lo planeado y lo entregado, y las tres cosas que salieron mejor y peor (con capturas anotadas).

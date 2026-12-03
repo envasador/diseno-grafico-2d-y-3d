@@ -101,7 +101,6 @@ nav:
       - Animación de ataque: ut2/08-animacion-de-ataque.md
       - Escenarios 2D: ut2/09-escenarios-2d.md
       - Animación dibujada: ut2/10-animacion-dibujada.md
-      - Postmortem de arte: ut2/11-postmortem-de-arte.md
 #  - UT3 Arte 3D:
 #      - ut3/index.md
 #      - Introducción a Blender: ut3/01-introduccion-3d-blender.md
@@ -122,6 +121,7 @@ nav:
   - Proyectos:
       - proyectos/index.md
       - Proyecto 0 · Concept: proyectos/proyecto-concept.md
+      - Postmortem de la Game Off: proyectos/postmortem-game-off.md
 #      - Proyecto 1 · Arte 2D: proyectos/proyecto-2d.md
 #      - Proyecto 2 · Arte 3D: proyectos/proyecto-3d.md
 #      - Proyecto 3 · Cinemática: proyectos/proyecto-cinematica.md
