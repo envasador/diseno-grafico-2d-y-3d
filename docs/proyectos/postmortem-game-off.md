@@ -32,7 +32,7 @@ Una fila por criterio. Para cada uno, una nota del 1 al 5 y una observación con
 
 | Criterio | Qué miras |
 |---|---|
-| RA1.f · Estilo | ¿Todo parece del mismo juego? ¿Paleta y tamaño de píxel coherentes? |
+| RA1.f · Estilo | ¿Todo parece del mismo juego? ¿La paleta se mantiene en todas las pantallas? |
 | RA3.a · Personajes | ¿El personaje se lee bien a su tamaño real y sobre sus fondos? |
 | RA3.c y RA3.d · Animaciones | ¿Qué animaciones hay, cuáles faltan y cómo están hechas? |
 | RA3.e y RA3.f · Tileset y nivel | ¿Se notan costuras o repeticiones? ¿Distingues lo jugable de la decoración? |
@@ -43,9 +43,21 @@ Una fila por criterio. Para cada uno, una nota del 1 al 5 y una observación con
 
 Si el juego no tiene algo (no hay fondos, por ejemplo), lo dices y pasas a la fila siguiente.
 
-### Si te toca un juego 2.5D
+### Según la técnica del juego
 
-Un juego 2.5D mezcla 2D y 3D. Puede ser un juego que se ve de lado pero tiene todo modelado en 3D (como *Donkey Kong Country: Tropical Freeze*), o uno con personajes dibujados que se mueven por un escenario 3D (como *Octopath Traveler* o *Paper Mario*). La ficha es la misma, pero en algunas filas cambia lo que hay que mirar:
+En los juegos de clase hay tres técnicas: **pixel art, arte dibujado y 2.5D con 3D**. La ficha es la misma para todos, pero cada técnica tiene sus problemas típicos, y conviene saber dónde mirar.
+
+#### Si es pixel art
+
+Fíjate en que **todo tenga el mismo tamaño de píxel**. Cuando un sprite se escala al doble y se pone junto a un tile a tamaño original, en la misma pantalla conviven píxeles grandes y pequeños (en la comunidad lo llaman *mixels*), y el ojo nota que algo chirría aunque no sepa decir qué. Mira también si los píxeles se ven nítidos o borrosos cuando el juego escala la imagen a pantalla completa, y si la paleta es limitada de verdad o se ha colado algún degradado. Lo tienes en [tamaño de la imagen](../ut2/03-tamano-de-la-imagen.md).
+
+#### Si es dibujado
+
+Aquí el equivalente al tamaño de píxel es **el trazo**: ¿todos los elementos tienen el mismo grosor de línea y el mismo acabado, o hay dibujos finos junto a otros con líneas gordas? Mira si alguna ilustración se ve borrosa o pixelada porque se dibujó pequeña y se agrandó en el motor. En las animaciones, fíjate en si [el personaje cambia de un frame a otro](../ut2/10-animacion-dibujada.md#que-el-personaje-no-cambie-de-un-frame-a-otro) (un brazo que crece, una cara que se mueve de sitio) y en si se nota que hay pocos dibujos. Y comprueba si el diseño tenía tanto detalle que no hubo tiempo de animarlo. Todo esto lo viste en [animación dibujada](../ut2/10-animacion-dibujada.md).
+
+#### Si es 2.5D con 3D
+
+Un juego 2.5D mezcla 2D y 3D. Puede verse de lado pero tener todo modelado en 3D (como *Donkey Kong Country: Tropical Freeze*), o tener personajes 2D, en pixel art o dibujados, moviéndose por un escenario 3D (como *Octopath Traveler* o *Paper Mario*). En algunas filas de la ficha cambia lo que hay que mirar:
 
 | Criterio | Qué miras en un 2.5D |
 |---|---|
