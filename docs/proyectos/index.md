@@ -15,7 +15,7 @@ Además de los proyectos, durante el curso hay actividades más cortas ligadas a
 
 | Actividad | Criterio | Lo que produces |
 |---|---|---|
-| [Postmortem de la Game Off](postmortem-game-off.md) | RA3.b | Análisis por criterios de evaluación del arte de vuestro juego de la jam y del de otro estudio, con tres cambios post-jam (una sesión) |
+| [Postmortem de la Game Off](postmortem-game-off.md) | RA1, RA2, RA3.b y RA3.c | Análisis del arte de vuestro juego de la jam y del de otro estudio, con tres cambios post-jam (una sesión) |
 
 ## El concept: un proyecto propio y un arranque breve en los demás
 

@@ -6,70 +6,51 @@ La Game Off cerró el 1 de diciembre y vuestro juego ya está en itch.io. Segura
 
 Un postmortem es lo que hace un estudio cuando termina un juego: se sienta con él ya entregado y se pregunta **qué salió bien, qué salió mal y qué haría distinto la próxima vez**. Se hace en frío, sin prisas y sin buscar culpables. Los estudios profesionales lo hacen siempre, y muchos lo publican: si lees alguno verás que a ellos también se les queda arte fuera.
 
-Nosotros vamos a hacer el postmortem **solo del arte**: personajes, animaciones, escenarios e interfaz.
+Nosotros vamos a hacer el postmortem **solo del arte**: personajes, escenarios, animaciones e interfaz.
 
 ## Por qué lo hacemos
 
 Porque **se aprende muchísimo mirando con atención lo que ya está hecho**, el vuestro y el de los demás. Cuando estás dentro de una jam no hay tiempo para pararse a pensar. Ahora sí.
 
-Y lo vamos a hacer con **los criterios de evaluación del Proyecto 1**. Así, cuando os toque producir vuestro arte 2D, ya sabréis qué se os va a pedir y qué aspecto tiene cuando algo falla.
+Y lo vamos a hacer con **los criterios de evaluación** de lo que llevamos de curso: el concept, la ilustración y la interfaz, y el arranque del arte 2D. Así repasáis lo que ya sabéis aplicándolo a un juego de verdad, y empezáis a mirar con otros ojos lo que vamos a ver en la UT2.
 
 ## Qué tienes que hacer
 
+Vas a rellenar **dos fichas**. Las dos tienen la misma tabla, pero cada una es de un juego distinto:
+
+| | Ficha A | Ficha B |
+|---|---|---|
+| **Qué juego** | El vuestro | El de otro estudio (os lo reparto yo) |
+| **Quién la hace** | El equipo | Tú solo |
+| **Qué lleva además de la tabla** | Qué queríais hacer, qué os dio tiempo y por qué, y vuestros tres cambios | Lo mejor de su arte y el cambio que más lo mejoraría |
+
 Todo se hace hoy, en el archivo de Figma de tu estudio, en tres pasos.
 
-**1. Vuestro juego, en equipo.** Poned la biblia de arte (o el concept de la jam) al lado del juego y apuntad **qué queríais hacer, qué os dio tiempo y por qué**. Después rellenad la ficha de vuestro juego. Cada uno indica qué parte del arte hizo.
+**1. Ficha A, en equipo.** Poned la biblia de arte (o el concept de la jam) al lado del juego y apuntad **qué queríais hacer, qué os dio tiempo y por qué**. Después rellenad la tabla con vuestro juego. Cada uno indica qué parte del arte hizo.
 
-**2. El juego de otro estudio, individual.** Te toca un juego de otro equipo (os lo reparto yo). Juégalo unos diez minutos haciendo capturas y rellena su ficha. Termínala con dos frases: **lo mejor de su arte y el cambio que más lo mejoraría**.
+**2. Ficha B, individual.** Juega unos diez minutos el juego que te ha tocado, haciendo capturas, y rellena la tabla. Termínala con dos frases: **lo mejor de su arte y el cambio que más lo mejoraría**.
 
-**3. Puesta en común.** Cada estudio lee las fichas que le han hecho y cuenta en tres minutos **los tres cambios de arte** que haría si tuviera una semana más.
+**3. Puesta en común.** Cada estudio lee las fichas B que le han hecho y cuenta en tres minutos **los tres cambios de arte** que haría si tuviera una semana más. Esos tres cambios se apuntan al final de vuestra ficha A.
 
-Si no participaste en la jam, en el primer paso analizas un juego de la [página de la jam](https://itch.io/jam/game-off-2026/entries) que se parezca a lo que haría un equipo de clase.
+Si no participaste en la jam, tu ficha A es de un juego de la [página de la jam](https://itch.io/jam/game-off-2026/entries) que se parezca a lo que haría un equipo de clase.
 
-### La ficha
+### La tabla de las fichas
 
-Una fila por criterio. Para cada uno, una nota del 1 al 5 y una observación con su captura.
+Una fila por criterio. En cada una, una nota del 1 al 5 para el juego y una observación con su captura.
 
 | Criterio | Qué miras |
 |---|---|
-| RA1.f · Estilo | ¿Todo parece del mismo juego? ¿La paleta se mantiene en todas las pantallas? |
-| RA3.a · Personajes | ¿El personaje se lee bien a su tamaño real y sobre sus fondos? |
-| RA3.c y RA3.d · Animaciones | ¿Qué animaciones hay, cuáles faltan y cómo están hechas? |
-| RA3.e y RA3.f · Tileset y nivel | ¿Se notan costuras o repeticiones? ¿Distingues lo jugable de la decoración? |
-| RA3.g · Perspectiva | ¿Personaje y escenario se ven desde el mismo sitio? |
-| RA3.h · Fondos | ¿El fondo da profundidad sin quitarle protagonismo a lo jugable? |
-| RA2.d y RA2.g · Interfaz y título | ¿El HUD y los menús se leen bien? ¿El título tiene el estilo del juego? |
-| RA3.b · Técnica | ¿Qué técnica usa el juego y en qué se diferencia de la vuestra? |
+| RA1.f · Estilo | ¿Todo parece del mismo juego? ¿Puedes describir el estilo en una frase? |
+| RA1.c · Silueta y color | ¿El personaje se distingue del fondo? ¿El color ayuda a saber qué es importante o peligroso? |
+| RA1.d · Personajes y objetos | ¿Se reconoce al personaje? ¿Distingues de un vistazo enemigos, objetos y peligros? |
+| RA1.e · Escenarios | ¿El escenario sitúa al personaje en su mundo? ¿Distingues lo que es suelo de lo que es decoración? |
+| RA2.d · Composición e interfaz | ¿El HUD y los menús se leen bien? ¿Tapan la acción en algún momento? |
+| RA2.f · Escala | ¿Todo se ve nítido a pantalla completa? ¿Hay elementos a una escala que no casa con el resto? |
+| RA2.g · Título y textos | ¿El título está trabajado como imagen, con el estilo del juego? ¿Las fuentes encajan? |
+| RA3.b · Técnica 2D | ¿Qué técnica usa el juego y en qué se diferencia de la vuestra? |
+| RA3.c · Movimientos | ¿Qué hace el personaje? ¿Qué animaciones tiene y cuáles echas en falta? |
 
-Si el juego no tiene algo (no hay fondos, por ejemplo), lo dices y pasas a la fila siguiente.
-
-### Según la técnica del juego
-
-En los juegos de clase hay tres técnicas: **pixel art, arte dibujado y 2.5D con 3D**. La ficha es la misma para todos, pero cada técnica tiene sus problemas típicos, y conviene saber dónde mirar.
-
-#### Si es pixel art
-
-Fíjate en que **todo tenga el mismo tamaño de píxel**. Cuando un sprite se escala al doble y se pone junto a un tile a tamaño original, en la misma pantalla conviven píxeles grandes y pequeños (en la comunidad lo llaman *mixels*), y el ojo nota que algo chirría aunque no sepa decir qué. Mira también si los píxeles se ven nítidos o borrosos cuando el juego escala la imagen a pantalla completa, y si la paleta es limitada de verdad o se ha colado algún degradado. Lo tienes en [tamaño de la imagen](../ut2/03-tamano-de-la-imagen.md).
-
-#### Si es dibujado
-
-Aquí el equivalente al tamaño de píxel es **el trazo**: ¿todos los elementos tienen el mismo grosor de línea y el mismo acabado, o hay dibujos finos junto a otros con líneas gordas? Mira si alguna ilustración se ve borrosa o pixelada porque se dibujó pequeña y se agrandó en el motor. En las animaciones, fíjate en si [el personaje cambia de un frame a otro](../ut2/10-animacion-dibujada.md#que-el-personaje-no-cambie-de-un-frame-a-otro) (un brazo que crece, una cara que se mueve de sitio) y en si se nota que hay pocos dibujos. Y comprueba si el diseño tenía tanto detalle que no hubo tiempo de animarlo. Todo esto lo viste en [animación dibujada](../ut2/10-animacion-dibujada.md).
-
-#### Si es 2.5D con 3D
-
-Un juego 2.5D mezcla 2D y 3D. Puede verse de lado pero tener todo modelado en 3D (como *Donkey Kong Country: Tropical Freeze*), o tener personajes 2D, en pixel art o dibujados, moviéndose por un escenario 3D (como *Octopath Traveler* o *Paper Mario*). En algunas filas de la ficha cambia lo que hay que mirar:
-
-| Criterio | Qué miras en un 2.5D |
-|---|---|
-| RA1.f · Estilo | ¿El 2D y el 3D parecen del mismo juego? ¿La luz del escenario afecta también a los sprites, o se ven pegados encima? |
-| RA3.a · Personajes | ¿El personaje se lee bien cuando la cámara se aleja o gira? |
-| RA3.c y RA3.d · Animaciones | Si son sprites, ¿tienen varias direcciones o solo perfil? ¿Se nota cuando el personaje gira? |
-| RA3.e y RA3.f · Nivel | Si el nivel está hecho con piezas 3D, ¿encajan entre sí? ¿Se repiten mucho? ¿Distingues lo que está en el plano de juego de lo que está delante o detrás? |
-| RA3.g · Perspectiva | ¿Se entiende la profundidad? ¿Calculas bien dónde vas a caer en un salto? ¿Los sprites se ven de canto en algún momento? |
-| RA3.h · Fondos | ¿Las capas lejanas pierden contraste como en un fondo pintado? ¿Hay objetos en primer plano que tapan la acción? |
-| RA3.b · Técnica | ¿Qué le permitió el 3D que vuestro juego no tiene (cámara que se mueve, luz, profundidad)? ¿Qué le costó? |
-
-En un 2.5D, **fíjate sobre todo en si el 2D y el 3D casan entre sí y en la perspectiva**. Es donde estos juegos aciertan o fallan.
+Si el juego no tiene algo (no hay título trabajado, por ejemplo), lo dices y pasas a la fila siguiente.
 
 ### Cómo escribir una observación
 
@@ -77,6 +58,45 @@ En un 2.5D, **fíjate sobre todo en si el 2D y el 3D casan entre sí y en la per
 
 Y recuerda: se critica el juego, nunca a las personas, y se tiene en cuenta que se hizo en un mes.
 
+### Según la técnica del juego
+
+Ya viste en la [introducción de la UT2](../ut2/01-arte-2d.md) que hay varias formas de hacer arte 2D. En los juegos de clase hay tres: **pixel art, arte dibujado y 2.5D con 3D**. La tabla es la misma para todos, pero cada técnica tiene sus problemas típicos, y conviene saber dónde mirar.
+
+#### Si es pixel art
+
+Fíjate en que **todo tenga el mismo tamaño de píxel**. Cuando un sprite se agranda al doble y se pone junto a otro elemento a tamaño original, en la misma pantalla conviven píxeles grandes y pequeños (en la comunidad lo llaman *mixels*), y el ojo nota que algo chirría aunque no sepa decir qué. Mira también si los píxeles se ven nítidos o borrosos cuando el juego se pone a pantalla completa. Las dos cosas van en la fila de la escala.
+
+#### Si es dibujado
+
+Aquí el equivalente al tamaño de píxel es **el trazo**: ¿todos los elementos tienen el mismo grosor de línea y el mismo acabado, o hay dibujos finos junto a otros con líneas gordas? Mira si alguna ilustración se ve borrosa porque se dibujó pequeña y se agrandó en el motor. Y en las animaciones, fíjate en si el personaje cambia de un dibujo a otro (un brazo que crece, una cara que se mueve de sitio), algo muy típico cuando se dibuja cada frame a mano.
+
+#### Si es 2.5D con 3D
+
+Un juego 2.5D mezcla 2D y 3D. Puede verse de lado pero tener todo modelado en 3D (como *Donkey Kong Country: Tropical Freeze*), o tener personajes 2D, en pixel art o dibujados, moviéndose por un escenario 3D (como *Octopath Traveler* o *Paper Mario*). En algunas filas cambia lo que hay que mirar:
+
+| Criterio | Qué miras en un 2.5D |
+|---|---|
+| RA1.f · Estilo | ¿El 2D y el 3D parecen del mismo juego? ¿La luz del escenario afecta también a los personajes, o se ven pegados encima? |
+| RA1.d · Personajes y objetos | ¿El personaje se lee bien cuando la cámara se aleja o gira? |
+| RA1.e · Escenarios | ¿Se entiende la profundidad? ¿Calculas bien dónde vas a caer en un salto? ¿Hay objetos delante que tapan la acción? |
+| RA2.f · Escala | ¿Los personajes 2D se ven con la misma nitidez que el escenario 3D? |
+| RA3.c · Movimientos | Si los personajes son 2D, ¿tienen dibujos para varias direcciones o solo de perfil? ¿Se nota cuando giran? |
+| RA3.b · Técnica 2D | ¿Qué le permitió el 3D que vuestro juego no tiene (cámara que se mueve, luz, profundidad)? ¿Qué le costó? |
+
+En un 2.5D, **fíjate sobre todo en si el 2D y el 3D casan entre sí y en la profundidad**. Es donde estos juegos aciertan o fallan.
+
 ## Cómo se evalúa
 
-Esta actividad cuenta para el criterio **RA3.b** (*se han identificado las diferentes técnicas de diseño artístico estableciendo sus diferencias*). Me fijaré en tres cosas: que identifiques bien la técnica de cada juego y la compares con la vuestra, que las observaciones de la ficha tengan captura, explicación y propuesta, y que el postmortem de vuestro juego sea honesto y termine en tres cambios realistas.
+**Cada fila de la tabla cuenta para su criterio de evaluación.** La nota de cada criterio sale de tus dos fichas: la A, que hacéis en equipo, y la B, que haces tú solo. Se evalúa tu análisis: una observación muy buena sobre un juego con problemas vale tanto como una sobre un juego precioso.
+
+Cada observación se valora así:
+
+| Nivel | Cómo es la observación |
+|---|---|
+| Excelente | Tiene captura anotada, explica por qué pasa con lo que hemos visto en clase y propone un cambio concreto y realista. |
+| Notable | Tiene captura y una explicación correcta, pero la propuesta es poco concreta. |
+| Adecuado | Describe lo que se ve con su captura, pero no explica por qué pasa o no propone nada. |
+| Insuficiente | Es una opinión sin justificar ("me gusta", "está bien"). |
+| No presenta | La fila está vacía sin explicar por qué. |
+
+La parte de qué queríais hacer y qué os dio tiempo, y vuestros tres cambios, son **requisito de la ficha A**: sin ellos, la ficha A no se corrige.
