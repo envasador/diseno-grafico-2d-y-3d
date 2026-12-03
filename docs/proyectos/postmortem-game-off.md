@@ -58,11 +58,11 @@ Va en tres partes. Las dos primeras las hacéis en Figma y la tercera la hacemos
 
 ### Primera parte. El postmortem de vuestro juego
 
-Juntaos como equipo, abrid la [biblia de arte](../concept/biblia-de-arte.md) (o el concept que hicierais para la jam) y ponedla al lado del juego entregado. Lo interesante está justo en la diferencia entre las dos: **qué planeasteis, qué entregasteis y por qué cambió**. Apuntadlo en una tabla así:
+Juntaos como equipo, abrid la [biblia de arte](../concept/biblia-de-arte.md) (o el concept que hicierais para la jam) y ponedla al lado del juego entregado. Lo interesante está justo en la diferencia entre las dos: **cuál era vuestra intención, qué os dio tiempo a hacer y por qué se quedó así**. Apuntadlo en una tabla así:
 
-| Elemento | Lo que planeamos | Lo que entregamos | Por qué cambió |
+| Elemento | Nuestra intención | Lo que nos dio tiempo | Por qué |
 |---|---|---|---|
-| Personaje | Cuatro animaciones | Idle y walk | El ataque se cayó la última semana |
+| Personaje | Idle, walk, ataque y salto | Idle y walk | El ataque se nos fue de las manos y la última semana tocó elegir |
 | ... | ... | ... | ... |
 
 Después elegid **las tres cosas del arte que mejor os salieron y las tres que peor**, cada una con su captura y explicada como vimos antes (lo que se ve, por qué pasa y qué haríais). Si os cuesta encontrar tres que salieran mal, volved a jugar. Están ahí, seguro.
@@ -111,6 +111,6 @@ Esta actividad cuenta para el criterio **RA3.b** (*se han identificado las difer
 |---|---|---|---|---|---|
 | **Identificación de técnicas y estilos** | Identifica con precisión el estilo y las técnicas de cada juego, y compara los juegos entre sí estableciendo diferencias claras. | Identifica correctamente el estilo y las técnicas, con alguna comparación entre juegos. | Reconoce el estilo y las técnicas principales, con diferencias poco detalladas. | Identificación vaga o con confusiones entre técnicas. | No identifica estilos ni técnicas. |
 | **Calidad de las observaciones** | Todas las observaciones tienen captura anotada, explican por qué pasa con conceptos de los apuntes y proponen un cambio concreto y realista. | La mayoría de observaciones están completas, con propuestas concretas. | Observaciones correctas, pero a menudo sin explicar por qué pasa o sin propuesta. | Observaciones de opinión ("me gusta", "está bien") sin justificar. | No hay observaciones. |
-| **Postmortem propio y plan post-jam** | Compara con honestidad lo planeado y lo entregado, explica las causas y prioriza tres cambios realistas y bien estimados. | Buena comparación y un plan de cambios razonable. | Comparación correcta pero superficial, o plan sin priorizar. | Postmortem incompleto o sin relación con el concept del juego. | No presenta el postmortem. |
+| **Postmortem propio y plan post-jam** | Compara con honestidad la intención y lo que dio tiempo a hacer, explica las causas y prioriza tres cambios realistas y bien estimados. | Buena comparación y un plan de cambios razonable. | Comparación correcta pero superficial, o plan sin priorizar. | Postmortem incompleto o sin relación con el concept del juego. | No presenta el postmortem. |
 
 Si no participaste en la jam, el tercer aspecto se evalúa con el juego externo de más que analizaste.
