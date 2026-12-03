@@ -52,7 +52,7 @@ Si el juego no tiene algo (no hay título trabajado, por ejemplo), lo dices y pa
 
 ### Cómo escribir una observación
 
-"El personaje está guapo" es muy amable, pero no le sirve a nadie. Cada observación tiene que decir **lo que ves, por qué pasa y qué harías**. Por ejemplo: *el personaje se pierde sobre el fondo de la cueva (captura). Los dos son marrones muy parecidos, así que la [silueta](../concept/siluetas.md) no se despega. Aclarando el fondo o poniéndole un contorno oscuro se arreglaría.*
+Si en la ficha pones solo "el personaje está guapo" o "no me gustan los colores", el equipo no sabe qué tiene que cambiar. Por eso cada observación tiene que decir **lo que ves, por qué pasa y qué harías**. Por ejemplo: *el personaje se pierde sobre el fondo de la cueva (captura). Los dos son marrones muy parecidos, así que la [silueta](../concept/siluetas.md) no se despega. Aclarando el fondo o poniéndole un contorno oscuro se arreglaría.*
 
 Y recuerda: se critica el juego, nunca a las personas, y se tiene en cuenta que se hizo en un mes.
 
