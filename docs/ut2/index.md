@@ -32,3 +32,4 @@ Esta unidad desarrolla el **RA3**: diseña elementos gráficos y animaciones en 
 | [UT2.8 Animación de ataque](08-animacion-de-ataque.md) | Anticipación, golpe, final y retroceso; easing |
 | [UT2.9 Escenarios 2D](09-escenarios-2d.md) | Tilemaps, parallax y perspectiva |
 | [UT2.10 Animación dibujada](10-animacion-dibujada.md) | Qué cambia si tu juego se dibuja a mano, con *Hollow Knight* como ejemplo |
+| [UT2.11 Postmortem de arte de la Game Off](11-postmortem-de-arte.md) | Análisis del arte de vuestro juego de la jam y del de otros estudios |
