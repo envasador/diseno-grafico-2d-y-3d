@@ -36,17 +36,17 @@ Todo se hace en una sesión de clase, en el archivo de Figma de tu estudio, en t
 
 Una fila por criterio. En cada una, una nota del 1 al 5 para el juego y una observación con su captura.
 
-| Criterio | Qué miras |
-|---|---|
-| **RA1.c** Se han aplicado las técnicas para el desarrollo del arte. | ¿El personaje se distingue del fondo? ¿El color ayuda a saber qué es importante o peligroso? |
-| **RA1.d** Se han diseñado personajes y objetos. | ¿Se reconoce al personaje? ¿Distingues de un vistazo enemigos, objetos y peligros? |
+| Criterio | Qué miras                                                                                          |
+|---|----------------------------------------------------------------------------------------------------|
+| **RA1.c** Se han aplicado las técnicas para el desarrollo del arte. | ¿El personaje se distingue del fondo? ¿El color ayuda a saber qué es importante o peligroso?       |
+| **RA1.d** Se han diseñado personajes y objetos. | ¿Se reconoce al personaje? ¿Distingues de un vistazo enemigos, objetos y peligros?                 |
 | **RA1.e** Se han diseñado fondos y escenarios. | ¿El escenario sitúa al personaje en su mundo? ¿Distingues lo que es suelo de lo que es decoración? |
-| **RA1.f** Se ha valorado qué estilo artístico usar para el juego. | ¿Todo parece del mismo juego? ¿Puedes describir el estilo en una frase? |
-| **RA2.d** Se han creado composiciones avanzadas. | ¿El HUD y los menús se leen bien? ¿Tapan la acción en algún momento? |
-| **RA2.f** Se ha definido la escala y optimización de las imágenes. | ¿Todo se ve nítido a pantalla completa? ¿Hay elementos a una escala que no casa con el resto? |
-| **RA2.g** Se han generado fuentes de texto mediante imágenes. | ¿El título está trabajado como imagen, con el estilo del juego? ¿Las fuentes encajan? |
-| **RA3.b** Se han identificado las diferentes técnicas de diseño artístico estableciendo sus diferencias. | ¿Qué técnica usa el juego y en qué se diferencia de la vuestra? |
-| **RA3.c** Se ha definido la secuencia de los tipos de movimientos de personajes y objetos del juego. | ¿Qué hace el personaje? ¿Qué animaciones tiene y cuáles echas en falta? |
+| **RA1.f** Se ha valorado qué estilo artístico usar para el juego. | ¿Todo parece del mismo juego? ¿Puedes describir el estilo en una frase?                            |
+| **RA2.d** Se han creado composiciones avanzadas. | ¿El HUD y los menús se leen bien? ¿Tapan la acción en algún momento?                               |
+| **RA2.f** Se ha definido la escala y optimización de las imágenes. | ¿Todo se ve nítido a pantalla completa? ¿Hay elementos a una escala que no casa con el resto?      |
+| **RA2.g** Se han generado fuentes de texto mediante imágenes. | ¿El título está trabajado como imagen, con el estilo del juego? ¿Las fuentes encajan?              |
+| **RA3.b** Se han identificado las diferentes técnicas de diseño artístico estableciendo sus diferencias. | ¿Qué técnica usa el juego y en qué se diferencia de las otras?                                     |
+| **RA3.c** Se ha definido la secuencia de los tipos de movimientos de personajes y objetos del juego. | ¿Qué hace el personaje? ¿Qué animaciones tiene y cuáles echas en falta?                            |
 
 Si el juego no tiene algo (no hay título trabajado, por ejemplo), lo dices y pasas a la fila siguiente.
 
