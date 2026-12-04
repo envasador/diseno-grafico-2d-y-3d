@@ -26,7 +26,7 @@ La **animación cut-out** divide al personaje en piezas (cabeza, torso, brazos, 
 
 La **animación esquelética** (skeletal animation) va un paso más allá: coloca un **esqueleto de huesos** dentro del personaje y las piezas del dibujo se deforman siguiendo esos huesos. Es **la misma idea que el rigging en 3D**, aplicada a imágenes 2D. Herramientas como Spine o los sistemas de animación 2D de Unity y Godot trabajan así. Permite reutilizar animaciones y conseguir movimientos muy suaves con pocos dibujos.
 
-En esta unidad vamos a trabajar **frame a frame**, porque es la técnica que mejor enseña los [principios de animación](05-principios-de-animacion.md). Y lo que aprendas aquí sobre poses clave y timing no se tira: **te servirá igual cuando animes con huesos**, en 2D o en 3D.
+En esta unidad vamos a trabajar **frame a frame**, porque es la técnica que mejor enseña los [principios de animación](08-principios-de-animacion.md). Y lo que aprendas aquí sobre poses clave y timing no se tira: **te servirá igual cuando animes con huesos**, en 2D o en 3D.
 
 ## Qué vas a producir
 

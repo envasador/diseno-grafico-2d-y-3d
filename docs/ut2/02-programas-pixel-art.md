@@ -40,7 +40,7 @@ Si tu juego va a ser dibujado a mano, como *Hollow Knight*, necesitas otra cosa:
 | Photoshop | Probablemente ya lo conoces | Animar frame a frame es incómodo, caro | Windows, macOS |
 | Affinity | Gratuito, ya lo conoces de la UT1 | No tiene línea de tiempo para animar | Windows, macOS |
 
-Todo lo que cambia al animar dibujado lo tienes en el apartado de [animación dibujada](10-animacion-dibujada.md).
+Todo lo que cambia al animar dibujado lo tienes en el apartado de [animación dibujada](13-animacion-dibujada.md).
 
 ## Aplicaciones móviles
 
@@ -54,4 +54,4 @@ En un proyecto real nadie se casa con un único programa: **cada tarea se hace c
 2. **Animaciones y tilesets** en el mismo editor, aprovechando su línea de tiempo y su rejilla.
 3. **Escenarios y efectos** en un programa de ilustración (Affinity o Photoshop), donde componer fondos grandes, pintar degradados de cielo o preparar capas de parallax es más cómodo.
 
-Las explicaciones de clase se hacen con **Pyxel Edit**, porque su rejilla de tiles hace muy visibles los conceptos de esta unidad. Puedes trabajar con otra herramienta siempre que **exporte PNG y sprite sheets con todos los frames del mismo tamaño**.
+Las explicaciones de clase se hacen con **Pyxel Edit**, porque su rejilla de tiles hace muy visibles los conceptos de esta unidad. Puedes trabajar con otra herramienta siempre que **exporte PNG y sprite sheets con todos los frames del mismo tamaño**. Cómo se usa Pyxel Edit lo tienes en [herramientas de Pyxel Edit](04-herramientas-pyxel-edit.md).
