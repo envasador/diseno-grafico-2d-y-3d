@@ -13,10 +13,10 @@
       
       
       
-        <link rel="prev" href="../03-tamano-de-la-imagen/">
+        <link rel="prev" href="../04-herramientas-pyxel-edit/">
       
       
-        <link rel="next" href="../05-principios-de-animacion/">
+        <link rel="next" href="../06-principios-de-animacion/">
       
       
         
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ut24-tiles-y-sprite-sheets" class="md-skip">
+        <a href="#ut25-tiles-y-sprite-sheets" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -965,6 +965,8 @@
       
         
       
+        
+      
     
     
     
@@ -1093,6 +1095,34 @@
     
   
     Tamaño de la imagen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-herramientas-pyxel-edit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herramientas de Pyxel Edit
   
 
     
@@ -1254,7 +1284,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-principios-de-animacion/" class="md-nav__link">
+      <a href="../06-principios-de-animacion/" class="md-nav__link">
         
   
   
@@ -1282,7 +1312,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-animacion-de-espera/" class="md-nav__link">
+      <a href="../07-animacion-de-espera/" class="md-nav__link">
         
   
   
@@ -1310,7 +1340,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-walking-cycle/" class="md-nav__link">
+      <a href="../08-walking-cycle/" class="md-nav__link">
         
   
   
@@ -1338,7 +1368,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../08-animacion-de-ataque/" class="md-nav__link">
+      <a href="../09-animacion-de-ataque/" class="md-nav__link">
         
   
   
@@ -1366,7 +1396,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-escenarios-2d/" class="md-nav__link">
+      <a href="../10-escenarios-2d/" class="md-nav__link">
         
   
   
@@ -1394,7 +1424,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-animacion-dibujada/" class="md-nav__link">
+      <a href="../11-animacion-dibujada/" class="md-nav__link">
         
   
   
@@ -1952,8 +1982,8 @@
   
 
 
-<h1 id="ut24-tiles-y-sprite-sheets">UT2.4 Tiles y sprite sheets<a class="headerlink" href="#ut24-tiles-y-sprite-sheets" title="Permanent link">&para;</a></h1>
-<p>Abre Pyxel Edit por primera vez y lo primero que verás es una rejilla de casillas. Y la vas a seguir viendo por todas partes, porque en este programa todo gira alrededor de ella. Cada casilla es un tile, y entender para qué sirve es la llave de casi todo lo que harás en esta unidad: <strong>con tiles construyes escenarios y con tiles construyes animaciones</strong>.</p>
+<h1 id="ut25-tiles-y-sprite-sheets">UT2.5 Tiles y sprite sheets<a class="headerlink" href="#ut25-tiles-y-sprite-sheets" title="Permanent link">&para;</a></h1>
+<p>Desde que creaste tu primer documento en Pyxel Edit tienes delante una rejilla de casillas, y la vas a seguir viendo por todas partes, porque en este programa todo gira alrededor de ella. Cada casilla es un tile, y entender para qué sirve es la llave de casi todo lo que harás en esta unidad: <strong>con tiles construyes escenarios y con tiles construyes animaciones</strong>.</p>
 <h2 id="que-es-un-tile">Qué es un tile<a class="headerlink" href="#que-es-un-tile" title="Permanent link">&para;</a></h2>
 <p>Un tile es <strong>una celda de tamaño fijo dentro de una rejilla</strong>, y en ella se dibuja. Según lo que dibujes, ese tile servirá para una de dos cosas muy distintas: <strong>formar parte de un escenario o ser un fotograma de una animación</strong>.</p>
 <h2 id="tiles-para-crear-tilesets">Tiles para crear tilesets<a class="headerlink" href="#tiles-para-crear-tilesets" title="Permanent link">&para;</a></h2>
@@ -1962,7 +1992,7 @@
 <p><img alt="Tileset y el escenario montado con sus piezas" loading="lazy" src="../../assets/ut2/tileset.png" /></p>
 <figcaption>Cada pieza del tileset ocupa un tile. Combinándolas se construye el escenario. Tileset © de su autor. Uso con fines educativos.</figcaption>
 </figure>
-<p>La ventaja es enorme: <strong>con unas pocas decenas de tiles bien diseñados montas niveles gigantes</strong>, el juego ocupa menos memoria y cambiar un nivel es tan fácil como mover piezas. ¿La pega? Que los tiles <strong>tienen que encajar entre sí sin que se noten las costuras</strong>, y eso tiene su truco. Lo verás con calma en <a href="../09-escenarios-2d/">escenarios 2D</a>.</p>
+<p>La ventaja es enorme: <strong>con unas pocas decenas de tiles bien diseñados montas niveles gigantes</strong>, el juego ocupa menos memoria y cambiar un nivel es tan fácil como mover piezas. ¿La pega? Que los tiles <strong>tienen que encajar entre sí sin que se noten las costuras</strong>, y eso tiene su truco. Lo verás con calma en <a href="../10-escenarios-2d/">escenarios 2D</a>.</p>
 <h2 id="tiles-para-crear-animaciones">Tiles para crear animaciones<a class="headerlink" href="#tiles-para-crear-animaciones" title="Permanent link">&para;</a></h2>
 <p>En animación, un tile <strong>funciona igual que un fotograma (frame)</strong> en cine, o que cada hoja de esos cuadernos que pasabas rápido con el pulgar para ver moverse un dibujo. Cada celda contiene una pose del personaje, y al reproducirlas seguidas aparece el movimiento.</p>
 <figure>
@@ -2034,7 +2064,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Pie" >
         
           
-          <a href="../03-tamano-de-la-imagen/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Tamaño de la imagen">
+          <a href="../04-herramientas-pyxel-edit/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Herramientas de Pyxel Edit">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2044,14 +2074,14 @@
                 Anterior
               </span>
               <div class="md-ellipsis">
-                Tamaño de la imagen
+                Herramientas de Pyxel Edit
               </div>
             </div>
           </a>
         
         
           
-          <a href="../05-principios-de-animacion/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Principios de animación">
+          <a href="../06-principios-de-animacion/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Principios de animación">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Siguiente
@@ -2098,6 +2128,8 @@
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/enlaces-externos.js"></script>
       
     
   </body>

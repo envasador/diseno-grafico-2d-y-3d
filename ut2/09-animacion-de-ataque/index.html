@@ -13,10 +13,10 @@
       
       
       
-        <link rel="prev" href="../08-animacion-de-ataque/">
+        <link rel="prev" href="../08-walking-cycle/">
       
       
-        <link rel="next" href="../10-animacion-dibujada/">
+        <link rel="next" href="../10-escenarios-2d/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Escenarios 2D - Diseño Gráfico 2D y 3D</title>
+        <title>Animación de ataque - Diseño Gráfico 2D y 3D</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#ut29-escenarios-2d" class="md-skip">
+        <a href="#ut29-animacion-de-ataque" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -113,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Escenarios 2D
+              Animación de ataque
             
           </span>
         </div>
@@ -965,6 +965,8 @@
       
         
       
+        
+      
     
     
     
@@ -1113,7 +1115,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../04-tiles-y-sprite-sheets/" class="md-nav__link">
+      <a href="../04-herramientas-pyxel-edit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Herramientas de Pyxel Edit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-tiles-y-sprite-sheets/" class="md-nav__link">
         
   
   
@@ -1141,7 +1171,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-principios-de-animacion/" class="md-nav__link">
+      <a href="../06-principios-de-animacion/" class="md-nav__link">
         
   
   
@@ -1169,7 +1199,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../06-animacion-de-espera/" class="md-nav__link">
+      <a href="../07-animacion-de-espera/" class="md-nav__link">
         
   
   
@@ -1197,7 +1227,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-walking-cycle/" class="md-nav__link">
+      <a href="../08-walking-cycle/" class="md-nav__link">
         
   
   
@@ -1205,34 +1235,6 @@
     
   
     Walking cycle
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../08-animacion-de-ataque/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Animación de ataque
   
 
     
@@ -1269,7 +1271,7 @@
   <span class="md-ellipsis">
     
   
-    Escenarios 2D
+    Animación de ataque
   
 
     
@@ -1287,7 +1289,7 @@
   <span class="md-ellipsis">
     
   
-    Escenarios 2D
+    Animación de ataque
   
 
     
@@ -1313,10 +1315,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#primero-la-perspectiva" class="md-nav__link">
+  <a href="#que-es" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Primero, la perspectiva
+        Qué es
       
     </span>
   </a>
@@ -1324,43 +1326,71 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tilesets-construir-con-piezas" class="md-nav__link">
+  <a href="#los-cuatro-estados-de-un-ataque" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tilesets: construir con piezas
+        Los cuatro estados de un ataque
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Los cuatro estados de un ataque">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anticipacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anticipación
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#montar-el-nivel" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#golpe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Montar el nivel
+        Golpe
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#fondos-y-parallax" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#final-del-golpe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Fondos y parallax
+        Final del golpe
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#la-fase-de-concept-del-escenario" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#retroceso" class="md-nav__link">
     <span class="md-ellipsis">
       
-        La fase de concept del escenario
+        Retroceso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#easing-suavidad-al-principio-y-al-final" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Easing: suavidad al principio y al final
       
     </span>
   </a>
@@ -1383,7 +1413,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-animacion-dibujada/" class="md-nav__link">
+      <a href="../10-escenarios-2d/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Escenarios 2D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../11-animacion-dibujada/" class="md-nav__link">
         
   
   
@@ -1856,10 +1914,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#primero-la-perspectiva" class="md-nav__link">
+  <a href="#que-es" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Primero, la perspectiva
+        Qué es
       
     </span>
   </a>
@@ -1867,43 +1925,71 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#tilesets-construir-con-piezas" class="md-nav__link">
+  <a href="#los-cuatro-estados-de-un-ataque" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Tilesets: construir con piezas
+        Los cuatro estados de un ataque
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Los cuatro estados de un ataque">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anticipacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anticipación
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#montar-el-nivel" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#golpe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Montar el nivel
+        Golpe
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#fondos-y-parallax" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#final-del-golpe" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Fondos y parallax
+        Final del golpe
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#la-fase-de-concept-del-escenario" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#retroceso" class="md-nav__link">
     <span class="md-ellipsis">
       
-        La fase de concept del escenario
+        Retroceso
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#easing-suavidad-al-principio-y-al-final" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Easing: suavidad al principio y al final
       
     </span>
   </a>
@@ -1930,64 +2016,69 @@
   
 
 
-<h1 id="ut29-escenarios-2d">UT2.9 Escenarios 2D<a class="headerlink" href="#ut29-escenarios-2d" title="Permanent link">&para;</a></h1>
-<p>Tu personaje ya respira, anda y ataca. Enhorabuena. Pero sigue flotando en un fondo transparente, y eso es un poco triste. <strong>Necesita un mundo.</strong></p>
-<p>En 2D ese mundo se construye de una forma muy particular: con <strong>piezas pequeñas que se repiten</strong> para formar el suelo y las paredes, y con <strong>capas que se mueven a distintas velocidades para simular profundidad</strong>. En este apartado verás cómo se planifican las dos cosas y qué decisiones de perspectiva tienes que tomar antes de dibujar la primera pieza.</p>
-<h2 id="primero-la-perspectiva">Primero, la perspectiva<a class="headerlink" href="#primero-la-perspectiva" title="Permanent link">&para;</a></h2>
-<p>Antes de dibujar un solo tile tienes que decidir <strong>desde dónde mira la cámara</strong>, porque cambia la forma de dibujar cada elemento del escenario. En 2D hay <strong>cuatro vistas principales</strong>:</p>
+<h1 id="ut29-animacion-de-ataque">UT2.9 Animación de ataque<a class="headerlink" href="#ut29-animacion-de-ataque" title="Permanent link">&para;</a></h1>
+<p>¿Has jugado a algo en el que pegar "se siente bien"? Pulsas el botón, el golpe sale al instante y cuando impacta casi lo notas en las manos. Y al revés: seguro que también has jugado a algo en el que pegas tres espadazos a un enemigo y parece que ni se ha enterado. Buena parte de esa diferencia se decide en la animación de ataque, y <strong>en muy pocos frames</strong>.</p>
+<h2 id="que-es">Qué es<a class="headerlink" href="#que-es" title="Permanent link">&para;</a></h2>
+<p>La animación de ataque es la que permite al jugador atacar con su personaje. Suele hacer uso de sus armas (cuchillos, espadas, pistolas, bates, hachas) o simplemente de sus puños. Hay infinitos ataques posibles, y el límite lo ponen tu imaginación y <strong>lo que tu personaje es</strong>: el ataque de un mago y el de un bárbaro no se parecen en nada.</p>
+<h2 id="los-cuatro-estados-de-un-ataque">Los cuatro estados de un ataque<a class="headerlink" href="#los-cuatro-estados-de-un-ataque" title="Permanent link">&para;</a></h2>
+<p>Un ataque se puede dividir en estados, que son momentos diferentes dentro de una misma acción: <strong>anticipación</strong>, <strong>golpe</strong>, <strong>final del golpe</strong> y <strong>retroceso</strong>. En pixel art cada estado suele ser uno o dos frames, así que puedes tomarlos directamente como fotogramas clave.</p>
+<figure>
+<p><img alt="Anticipación, golpe, final del golpe y retroceso" loading="lazy" src="../../assets/ut2/ataque-estados.png" /></p>
+<figcaption>Los cuatro estados de la animación de ataque. El golpe es el más importante. Sprites © de sus respectivos autores. Uso con fines educativos.</figcaption>
+</figure>
+<h3 id="anticipacion">Anticipación<a class="headerlink" href="#anticipacion" title="Permanent link">&para;</a></h3>
+<p>Es <strong>la preparación</strong>: el personaje recoge el brazo o echa el arma hacia atrás antes de golpear. La anticipación le dice al ojo que algo va a pasar y <strong>hace que el golpe posterior parezca más fuerte</strong>.</p>
+<p>En el personaje del jugador, con cuidado. Puede no existir, y <strong>como mucho debería durar un frame</strong>. ¿Por qué? Porque cada frame de anticipación es tiempo en el que el jugador ya ha pulsado el botón y todavía no ha pasado nada. Pon más de uno y te dirán que <strong>el control "va lento"</strong>.</p>
+<p>En los <strong>enemigos</strong> es justo al revés. Ahí interesa <strong>una anticipación larga y clara</strong>, de varios frames, porque es la señal que avisa al jugador de que viene un ataque y <strong>le da tiempo a esquivarlo</strong>. Cuando un jefe final te parece difícil pero justo, muchas veces es porque sus anticipaciones están muy bien hechas.</p>
+<h3 id="golpe">Golpe<a class="headerlink" href="#golpe" title="Permanent link">&para;</a></h3>
+<p>Es <strong>el frame más importante del ataque</strong>, el momento del impacto. Tiene que ser rápido, uno o dos frames, y es <strong>donde se concentra la fuerza</strong> del movimiento. La estela que acompaña al arma es el efecto de <a href="../06-principios-de-animacion/#squash-stretch-y-motion-blur">motion blur</a> que viste en los principios de animación: dibujas el recorrido del arma como una forma alargada, a veces combinada con un stretch del cuerpo.</p>
+<h3 id="final-del-golpe">Final del golpe<a class="headerlink" href="#final-del-golpe" title="Permanent link">&para;</a></h3>
+<p>Es el frame con la pose en la que termina el movimiento. Suele parecerse a la pose del golpe, pero <strong>sin el efecto de desenfoque</strong>: el arma ya ha llegado al final de su recorrido y el cuerpo está extendido.</p>
+<h3 id="retroceso">Retroceso<a class="headerlink" href="#retroceso" title="Permanent link">&para;</a></h3>
+<p>Puede no existir. Su función es <strong>suavizar la vuelta a otra animación distinta</strong> (andar, saltar, esperar). Es un frame con una pose intermedia entre la del ataque y la pose de espera del personaje, para que el cambio no sea brusco.</p>
 <table>
 <thead>
 <tr>
-<th>Vista</th>
-<th>Cómo se ve el mundo</th>
-<th>Ejemplos</th>
+<th>Estado</th>
+<th>Frames</th>
+<th>Clave</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Lateral (side view)</td>
-<td>De perfil, con gravedad hacia abajo</td>
-<td><em>Celeste</em>, <em>Hollow Knight</em>, <em>Dead Cells</em></td>
+<td>Anticipación</td>
+<td>0 o 1 en el jugador; varios en enemigos</td>
+<td>Más frames = más retardo en el control</td>
 </tr>
 <tr>
-<td>Cenital (top-down)</td>
-<td>Desde arriba, casi en planta</td>
-<td><em>Hotline Miami</em>, juegos clásicos de naves</td>
+<td>Golpe</td>
+<td>1 o 2</td>
+<td>El frame más importante; lleva motion blur</td>
 </tr>
 <tr>
-<td>Tres cuartos (3/4)</td>
-<td>Desde arriba y ligeramente de frente: ves el techo y la fachada</td>
-<td><em>Stardew Valley</em>, <em>The Legend of Zelda: A Link to the Past</em></td>
+<td>Final del golpe</td>
+<td>1</td>
+<td>Pose final, sin desenfoque</td>
 </tr>
 <tr>
-<td>Isométrica</td>
-<td>En diagonal, con ángulos fijos, sin punto de fuga</td>
-<td><em>Hades</em>, <em>Into the Breach</em></td>
+<td>Retroceso</td>
+<td>0 o 1</td>
+<td>Transición hacia la siguiente animación</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Personaje y escenario tienen que compartir vista.</strong> Un personaje de perfil caminando sobre un suelo en tres cuartos rompe la ilusión al instante (y queda rarísimo).</p>
-<p>La vista isométrica tiene una particularidad en pixel art: sus líneas se construyen con una proporción de <strong>dos píxeles en horizontal por uno en vertical</strong>, que es la que produce diagonales limpias sin dientes de sierra.</p>
-<h2 id="tilesets-construir-con-piezas">Tilesets: construir con piezas<a class="headerlink" href="#tilesets-construir-con-piezas" title="Permanent link">&para;</a></h2>
-<p>Ya viste en <a href="../04-tiles-y-sprite-sheets/">tiles y sprite sheets</a> que un tileset es un conjunto de piezas de escenario dibujadas en una rejilla. Diseñar uno bueno <strong>tiene tres retos</strong>.</p>
-<p>El primero es que <strong>las piezas encajen</strong>. Un tile de suelo tiene que poder repetirse a izquierda y derecha sin que se vea la costura. Para comprobarlo, colócalo en una rejilla de <strong>tres por tres copias</strong> y busca cualquier línea o patrón que delate la repetición.</p>
-<p>El segundo es <strong>cubrir todos los casos</strong>. Un bloque de tierra necesita pieza central, bordes superior e inferior, laterales, cuatro esquinas exteriores y cuatro interiores. Si falta alguna, el diseñador de niveles no podrá cerrar ciertas formas. Los motores tienen sistemas de <strong>autotiling</strong> (las reglas de tiles en Unity, los terrains de Godot) que eligen automáticamente la pieza correcta según sus vecinas, pero necesitan que todas estén dibujadas.</p>
-<p>El tercero es <strong>evitar la monotonía</strong>. Si el mismo tile de hierba se repite doscientas veces, el ojo pilla el patrón enseguida y el jugador nota el copia y pega aunque no sepa decir por qué. Dibuja <strong>dos o tres variantes</strong> de las piezas más frecuentes (una con una piedra, otra con una flor) y mézclalas.</p>
-<h2 id="montar-el-nivel">Montar el nivel<a class="headerlink" href="#montar-el-nivel" title="Permanent link">&para;</a></h2>
-<p>Los tiles se colocan con un <strong>editor de mapas</strong>. Puedes usar <strong>Tiled</strong>, un editor gratuito que exporta mapas a casi cualquier motor, o los editores integrados: <strong>Tilemap</strong> en Unity y <strong>TileMapLayer</strong> en Godot. En todos, el flujo es parecido: cargas el tileset, defines el tamaño del tile y pintas el nivel con las piezas como si fueran pinceles.</p>
-<p>Organiza el mapa en <strong>capas separadas</strong>. Una capa para el suelo y las paredes con las que el personaje colisiona, otra para la decoración que queda detrás, otra para la que queda delante. Esa separación facilita que programación configure las colisiones y te permite cambiar la decoración sin tocar lo jugable.</p>
-<p>En un juego dibujado a mano la decoración no suele ir en rejilla: se colocan piezas dibujadas libremente, en capas. Lo ves con <em>Hollow Knight</em> en el apartado de <a href="../10-animacion-dibujada/#escenarios-por-capas">animación dibujada</a>.</p>
-<h2 id="fondos-y-parallax">Fondos y parallax<a class="headerlink" href="#fondos-y-parallax" title="Permanent link">&para;</a></h2>
-<p>Lo que queda detrás del nivel jugable (el cielo, las montañas, la ciudad lejana) no suele construirse con tiles. Se pinta como <strong>ilustraciones grandes</strong>, a menudo en un programa de ilustración, divididas en capas según su distancia.</p>
-<p>El <strong>parallax scrolling</strong> aprovecha esas capas: cuando la cámara se mueve, <strong>cada capa se desplaza a una velocidad distinta</strong>. Las lejanas se mueven muy despacio y las cercanas más deprisa, exactamente como cuando miras por la ventanilla del tren: los postes pasan volando y las montañas casi no se mueven. <strong>Con tres o cuatro capas</strong> ya se consigue una sensación de profundidad muy convincente.</p>
-<p>Al pintar las capas de parallax ten en cuenta tres cosas:</p>
-<ul>
-<li><strong>Perspectiva atmosférica.</strong> Cuanto más lejos está una capa, menos contraste, menos saturación y más se acerca al color del cielo.</li>
-<li><strong>Continuidad horizontal.</strong> Las capas que se repiten al desplazarse tienen que enlazar por los lados sin costura, igual que los tiles.</li>
-<li><strong>Jerarquía con lo jugable.</strong> El fondo está para acompañar, y nunca debe competir con el primer plano. Si el jugador duda de si una plataforma es suelo o decoración, el fondo tiene demasiado contraste.</li>
-</ul>
-<h2 id="la-fase-de-concept-del-escenario">La fase de concept del escenario<a class="headerlink" href="#la-fase-de-concept-del-escenario" title="Permanent link">&para;</a></h2>
-<p>Los escenarios <strong>también pasan por concept</strong> antes de producirse. Unos <a href="../../concept/thumbnails/">thumbnails</a> de composición te ayudan a decidir cuántas capas de profundidad tendrá la escena, un <a href="../../concept/color/#color-keys-y-color-script">color key</a> fija la paleta y la atmósfera, y una <a href="../../concept/hojas-de-produccion/#hojas-de-props-y-de-entornos">hoja de entornos</a> con las piezas del tileset y el personaje al lado para comparar escala evita sorpresas al montar el nivel.</p>
+<h2 id="easing-suavidad-al-principio-y-al-final">Easing: suavidad al principio y al final<a class="headerlink" href="#easing-suavidad-al-principio-y-al-final" title="Permanent link">&para;</a></h2>
+<p>El easing controla <strong>cómo acelera y frena un movimiento</strong>. Fíjate en el salto de cualquier plataformas que se sienta bien: el personaje sale disparado, se queda un instante flotando arriba y cae cada vez más deprisa. En la vida real <strong>nada arranca ni se detiene de golpe</strong>, y los juegos que se sienten bien lo imitan.</p>
+<p>El <strong>ease in</strong> (suavidad al principio) hace que el movimiento arranque despacio y vaya acelerando. El <strong>ease out</strong> (suavidad al final) hace que llegue rápido y frene poco a poco. El <strong>ease in-out</strong> combina los dos. En la práctica se consigue con <strong>el espaciado entre frames</strong>: frames muy juntos donde el movimiento es lento y muy separados donde es rápido, igual que la pelota que viste en el <a href="../06-principios-de-animacion/#timing">timing</a>.</p>
+<figure>
+<p><img alt="Ease in y ease out" loading="lazy" src="../../assets/ut2/easing.png" /></p>
+<figcaption>Ease in: suavidad al principio. Ease out: suavidad al final. Uso con fines educativos.</figcaption>
+</figure>
+<p>En un ataque, el golpe tiene que ser instantáneo, así que <strong>no lleva ease in</strong>. Donde el easing marca la diferencia es después del impacto. Con <strong>ease out</strong>, el arma frena en dos o tres frames y <strong>el golpe resulta pesado y contundente</strong>. Sin él, el arma se para en seco y el movimiento parece mecánico.</p>
+<figure>
+<p><img alt="Golpe con ease out y golpe sin ease out" loading="lazy" src="../../assets/ut2/easy-out.png" /></p>
+<figcaption>A la izquierda, el golpe con ease out; a la derecha, sin él. Sprites © de sus respectivos autores. Uso con fines educativos.</figcaption>
+</figure>
 
 
 
@@ -2025,7 +2116,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Pie" >
         
           
-          <a href="../08-animacion-de-ataque/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Animación de ataque">
+          <a href="../08-walking-cycle/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: Walking cycle">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2035,20 +2126,20 @@
                 Anterior
               </span>
               <div class="md-ellipsis">
-                Animación de ataque
+                Walking cycle
               </div>
             </div>
           </a>
         
         
           
-          <a href="../10-animacion-dibujada/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Animación dibujada">
+          <a href="../10-escenarios-2d/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Escenarios 2D">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Siguiente
               </span>
               <div class="md-ellipsis">
-                Animación dibujada
+                Escenarios 2D
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -2089,6 +2180,8 @@
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/enlaces-externos.js"></script>
       
     
   </body>
