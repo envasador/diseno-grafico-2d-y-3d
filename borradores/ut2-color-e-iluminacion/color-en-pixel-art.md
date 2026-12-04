@@ -19,7 +19,7 @@ Al hacer doble clic en el color principal se abre el selector, donde ajustas el 
 - **La luminosidad (lightness)** es lo claro o lo oscuro que es, desde casi negro hasta casi blanco.
 
 <figure markdown>
-![Escalas de matiz, saturación y luminosidad](../assets/ut2/color-matiz-saturacion-luminosidad.png){ loading=lazy }
+![Escalas de matiz, saturación y luminosidad](img/color-matiz-saturacion-luminosidad.png){ loading=lazy }
 <figcaption>Matiz, saturación y luminosidad: los tres mandos con los que se ajusta cualquier color. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
@@ -34,14 +34,14 @@ La forma más intuitiva de hacer una rampa es quedarte con el mismo matiz y **mo
 La forma que usan los artistas de pixel art es otra: **mover también el matiz**. A medida que el color se oscurece, el matiz gira hacia los colores fríos (azules y morados) y pierde algo de saturación. A medida que se aclara, gira hacia los cálidos (naranjas y amarillos). Esta técnica se conoce como **hue shifting**, y en la imagen la ves con el nombre de sombreado.
 
 <figure markdown>
-![Rampa de luminosidad frente a rampa de sombreado con cambio de matiz](../assets/ut2/color-luminosidad-vs-sombreado.png){ loading=lazy }
+![Rampa de luminosidad frente a rampa de sombreado con cambio de matiz](img/color-luminosidad-vs-sombreado.png){ loading=lazy }
 <figcaption>A la izquierda, una rampa que solo cambia la luminosidad. A la derecha, una rampa de sombreado en la que el matiz se enfría en las sombras y se calienta en las luces. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
 Fíjate en lo que pasa al aplicar cada rampa a un objeto. El cubo de la izquierda está sombreado solo con luminosidad: correcto, pero parece de plástico y su sombra es un agujero negro. El de la derecha usa la rampa con cambio de matiz, y de repente parece que hay **una luz de verdad** en la escena. Es la misma idea de luz cálida y sombra fría que viste en el concept, llevada a cada rampa de tu paleta.
 
 <figure markdown>
-![Cubo sombreado con luminosidad y cubo sombreado con cambio de matiz](../assets/ut2/color-cubos-sombreado.png){ loading=lazy }
+![Cubo sombreado con luminosidad y cubo sombreado con cambio de matiz](img/color-cubos-sombreado.png){ loading=lazy }
 <figcaption>El mismo cubo sombreado con una rampa de luminosidad y con una rampa de sombreado. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
@@ -56,12 +56,12 @@ Tres consejos para tus rampas:
 La rueda de colores ordena los matices en un círculo, y es la herramienta que usas para decidir qué colores combinan. En la versión clásica tiene tres niveles: los **primarios** (rojo, amarillo y azul), los **secundarios**, que salen de mezclar dos primarios (naranja, verde y morado), y los **terciarios**, que salen de mezclar un primario con un secundario vecino.
 
 <figure markdown>
-![Rueda de colores](../assets/ut2/color-rueda-cromatica.png){ loading=lazy }
+![Rueda de colores](img/color-rueda-cromatica.png){ loading=lazy }
 <figcaption>La rueda de colores. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
 <figure markdown>
-![Colores primarios, secundarios y terciarios en la rueda](../assets/ut2/color-primarios-secundarios-terciarios.png){ loading=lazy }
+![Colores primarios, secundarios y terciarios en la rueda](img/color-primarios-secundarios-terciarios.png){ loading=lazy }
 <figcaption>Primarios (1), secundarios (2) y terciarios (3), y de qué mezcla sale cada uno. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ La rueda también te ayuda con el cambio de matiz de las rampas: cuando oscurece
 Las combinaciones de colores que viste en el concept (monocromática, análogos, complementarios y tríada) se notan muchísimo en un sprite, porque en tan poco espacio cada color pesa mucho. Mira el mismo personaje coloreado con cada esquema:
 
 <figure markdown>
-![El mismo personaje con esquema monocromático, análogo, complementario y triádico](../assets/ut2/color-esquemas.png){ loading=lazy }
+![El mismo personaje con esquema monocromático, análogo, complementario y triádico](img/color-esquemas.png){ loading=lazy }
 <figcaption>El mismo sprite con cuatro esquemas de color. Encima de cada uno, los colores que usa en la rueda. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 

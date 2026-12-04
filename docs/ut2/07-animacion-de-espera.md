@@ -1,4 +1,4 @@
-# UT2.9 Animación de espera
+# UT2.7 Animación de espera
 
 Suelta el mando en mitad de una partida. El personaje sigue ahí, respirando, balanceándose, parpadeando. Y si tardas un rato en volver, a lo mejor se sienta, mira el reloj o se pone a jugar con su arma. Esa animación, que parece un detalle sin importancia, es **la que más veces va a ver el jugador en todo el juego**. Piénsalo: ¿cuánto tiempo pasa tu personaje quieto mientras lees un diálogo, miras el mapa o decides por dónde tirar?
 

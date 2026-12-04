@@ -25,7 +25,7 @@ Cuando la luz toca un objeto, aparecen siempre las mismas zonas, y conviene sabe
 Fíjate en el personaje de la imagen. En el centro tienes la capa de luces sola: unos pocos píxeles claros en el pelo, los hombros, el filo de la espada y la parte delantera de las piernas. Parecen poca cosa, pero al ponerlos sobre el color base el personaje gana volumen de inmediato.
 
 <figure markdown>
-![Personaje con color base, capa de luces y resultado final](../assets/ut2/sombreado-personaje.png){ loading=lazy }
+![Personaje con color base, capa de luces y resultado final](img/sombreado-personaje.png){ loading=lazy }
 <figcaption>Color base, capa de luces sola y resultado final. Las luces van en su propia capa. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ Además de dar volumen, la dirección de la luz **cuenta cosas**. El mismo perso
 **Desde abajo.** La luz viene del suelo: una hoguera, lava, una linterna bajo la barbilla. Ilumina zonas que normalmente están en sombra (la barbilla, la parte inferior de los brazos) y por eso **resulta inquietante**. Es un clásico de las escenas de terror y de los villanos.
 
 <figure markdown>
-![El mismo personaje con iluminación diagonal, cenital y desde abajo](../assets/ut2/iluminacion-diagonal-cenital-abajo.png){ loading=lazy }
+![El mismo personaje con iluminación diagonal, cenital y desde abajo](img/iluminacion-diagonal-cenital-abajo.png){ loading=lazy }
 <figcaption>Iluminación diagonal, cenital y desde abajo sobre el mismo personaje. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Además de dar volumen, la dirección de la luz **cuenta cosas**. El mismo perso
 **Luz de borde** (rim light). Una luz trasera o lateral que dibuja **una línea fina de color** en el contorno del personaje. Sirve sobre todo para **separarlo de un fondo oscuro**, y por eso la ves tanto en juegos de acción con escenarios nocturnos o cuevas. Suele tener un color distinto al de la luz principal (en la imagen, azul), lo que conecta con lo que viste en el concept sobre usar dos fuentes de luz complementarias.
 
 <figure markdown>
-![El mismo personaje a contraluz y con luz de borde](../assets/ut2/iluminacion-contraluz-borde.png){ loading=lazy }
+![El mismo personaje a contraluz y con luz de borde](img/iluminacion-contraluz-borde.png){ loading=lazy }
 <figcaption>Contraluz y luz de borde: dos formas de iluminar desde detrás. Material de clase de pixel art con Pyxel Edit. Uso con fines educativos.</figcaption>
 </figure>
 

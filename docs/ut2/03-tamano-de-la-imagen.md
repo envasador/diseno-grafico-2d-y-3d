@@ -22,7 +22,7 @@ Lo que sí hay que tener claro es la factura. Una espada de 16×16 tiene 256 pí
 
 ## Dimensiones recomendadas
 
-En videojuegos se trabaja casi siempre con dimensiones cuadradas que son **potencias de dos**: 16, 32, 64, 128, 256, 512 y 1024 píxeles de lado. Son los tamaños que mejor gestionan los motores (Unity, Godot) y las herramientas de empaquetado de texturas como TexturePacker. Verás por qué con más detalle en el apartado de [tiles y sprite sheets](07-tiles-y-sprite-sheets.md).
+En videojuegos se trabaja casi siempre con dimensiones cuadradas que son **potencias de dos**: 16, 32, 64, 128, 256, 512 y 1024 píxeles de lado. Son los tamaños que mejor gestionan los motores (Unity, Godot) y las herramientas de empaquetado de texturas como TexturePacker. Verás por qué con más detalle en el apartado de [tiles y sprite sheets](05-tiles-y-sprite-sheets.md).
 
 <figure markdown>
 ![Comparación de tamaños de 32x32 a 1024x1024](../assets/ut2/tamano-potencias.png){ loading=lazy }
@@ -50,4 +50,4 @@ Al dibujar a mano **no hay una rejilla que respetar**, así que el tamaño del l
 
 Lo que sí sigue igual es la factura, y aquí es más alta. Un frame de 512×512 píxeles ocupa en memoria **unos 1 MB sin comprimir** (cada píxel guarda cuatro valores: rojo, verde, azul y transparencia). Multiplícalo por todos los frames de todas las animaciones y entenderás por qué los juegos dibujados **cuidan tanto cuántos frames tiene cada animación**. Las potencias de dos tampoco desaparecen: los frames sueltos pueden tener cualquier tamaño, pero el sprite sheet que los reúne conviene que las respete.
 
-Lo tienes desarrollado en el apartado de [animación dibujada](13-animacion-dibujada.md).
+Lo tienes desarrollado en el apartado de [animación dibujada](11-animacion-dibujada.md).

@@ -40,7 +40,7 @@ Si tu juego va a ser dibujado a mano, como *Hollow Knight*, necesitas otra cosa:
 | Photoshop | Probablemente ya lo conoces | Animar frame a frame es incómodo, caro | Windows, macOS |
 | Affinity | Gratuito, ya lo conoces de la UT1 | No tiene línea de tiempo para animar | Windows, macOS |
 
-Todo lo que cambia al animar dibujado lo tienes en el apartado de [animación dibujada](13-animacion-dibujada.md).
+Todo lo que cambia al animar dibujado lo tienes en el apartado de [animación dibujada](11-animacion-dibujada.md).
 
 ## Aplicaciones móviles
 

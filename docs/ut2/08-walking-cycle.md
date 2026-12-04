@@ -1,4 +1,4 @@
-# UT2.10 Walking cycle
+# UT2.8 Walking cycle
 
 Andas todos los días y seguro que nunca te has parado a pensar cómo lo haces. Hasta que intentas animarlo. Ahí descubres que **andar es un lío**: las piernas se alternan, los brazos van al revés que ellas, el cuerpo sube y baja y todo tiene que repetirse sin que se note el corte.
 

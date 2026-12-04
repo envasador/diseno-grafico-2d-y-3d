@@ -1,4 +1,4 @@
-# UT2.12 Escenarios 2D
+# UT2.10 Escenarios 2D
 
 Tu personaje ya respira, anda y ataca. Enhorabuena. Pero sigue flotando en un fondo transparente, y eso es un poco triste. **Necesita un mundo.**
 
@@ -21,7 +21,7 @@ La vista isométrica tiene una particularidad en pixel art: sus líneas se const
 
 ## Tilesets: construir con piezas
 
-Ya viste en [tiles y sprite sheets](07-tiles-y-sprite-sheets.md) que un tileset es un conjunto de piezas de escenario dibujadas en una rejilla. Diseñar uno bueno **tiene tres retos**.
+Ya viste en [tiles y sprite sheets](05-tiles-y-sprite-sheets.md) que un tileset es un conjunto de piezas de escenario dibujadas en una rejilla. Diseñar uno bueno **tiene tres retos**.
 
 El primero es que **las piezas encajen**. Un tile de suelo tiene que poder repetirse a izquierda y derecha sin que se vea la costura. Para comprobarlo, colócalo en una rejilla de **tres por tres copias** y busca cualquier línea o patrón que delate la repetición.
 
@@ -35,7 +35,7 @@ Los tiles se colocan con un **editor de mapas**. Puedes usar **Tiled**, un edito
 
 Organiza el mapa en **capas separadas**. Una capa para el suelo y las paredes con las que el personaje colisiona, otra para la decoración que queda detrás, otra para la que queda delante. Esa separación facilita que programación configure las colisiones y te permite cambiar la decoración sin tocar lo jugable.
 
-En un juego dibujado a mano la decoración no suele ir en rejilla: se colocan piezas dibujadas libremente, en capas. Lo ves con *Hollow Knight* en el apartado de [animación dibujada](13-animacion-dibujada.md#escenarios-por-capas).
+En un juego dibujado a mano la decoración no suele ir en rejilla: se colocan piezas dibujadas libremente, en capas. Lo ves con *Hollow Knight* en el apartado de [animación dibujada](11-animacion-dibujada.md#escenarios-por-capas).
 
 ## Fondos y parallax
 

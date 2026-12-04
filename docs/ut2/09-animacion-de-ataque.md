@@ -1,4 +1,4 @@
-# UT2.11 Animación de ataque
+# UT2.9 Animación de ataque
 
 ¿Has jugado a algo en el que pegar "se siente bien"? Pulsas el botón, el golpe sale al instante y cuando impacta casi lo notas en las manos. Y al revés: seguro que también has jugado a algo en el que pegas tres espadazos a un enemigo y parece que ni se ha enterado. Buena parte de esa diferencia se decide en la animación de ataque, y **en muy pocos frames**.
 
@@ -25,7 +25,7 @@ En los **enemigos** es justo al revés. Ahí interesa **una anticipación larga 
 
 ### Golpe
 
-Es **el frame más importante del ataque**, el momento del impacto. Tiene que ser rápido, uno o dos frames, y es **donde se concentra la fuerza** del movimiento. La estela que acompaña al arma es el efecto de [motion blur](08-principios-de-animacion.md#squash-stretch-y-motion-blur) que viste en los principios de animación: dibujas el recorrido del arma como una forma alargada, a veces combinada con un stretch del cuerpo.
+Es **el frame más importante del ataque**, el momento del impacto. Tiene que ser rápido, uno o dos frames, y es **donde se concentra la fuerza** del movimiento. La estela que acompaña al arma es el efecto de [motion blur](06-principios-de-animacion.md#squash-stretch-y-motion-blur) que viste en los principios de animación: dibujas el recorrido del arma como una forma alargada, a veces combinada con un stretch del cuerpo.
 
 ### Final del golpe
 
@@ -47,7 +47,7 @@ Puede no existir. Su función es **suavizar la vuelta a otra animación distinta
 
 El easing controla **cómo acelera y frena un movimiento**. Fíjate en el salto de cualquier plataformas que se sienta bien: el personaje sale disparado, se queda un instante flotando arriba y cae cada vez más deprisa. En la vida real **nada arranca ni se detiene de golpe**, y los juegos que se sienten bien lo imitan.
 
-El **ease in** (suavidad al principio) hace que el movimiento arranque despacio y vaya acelerando. El **ease out** (suavidad al final) hace que llegue rápido y frene poco a poco. El **ease in-out** combina los dos. En la práctica se consigue con **el espaciado entre frames**: frames muy juntos donde el movimiento es lento y muy separados donde es rápido, igual que la pelota que viste en el [timing](08-principios-de-animacion.md#timing).
+El **ease in** (suavidad al principio) hace que el movimiento arranque despacio y vaya acelerando. El **ease out** (suavidad al final) hace que llegue rápido y frene poco a poco. El **ease in-out** combina los dos. En la práctica se consigue con **el espaciado entre frames**: frames muy juntos donde el movimiento es lento y muy separados donde es rápido, igual que la pelota que viste en el [timing](06-principios-de-animacion.md#timing).
 
 <figure markdown>
 ![Ease in y ease out](../assets/ut2/easing.png){ loading=lazy }

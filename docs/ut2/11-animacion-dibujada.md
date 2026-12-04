@@ -1,4 +1,4 @@
-# UT2.13 Animación dibujada
+# UT2.11 Animación dibujada
 
 Llevas toda la unidad contando píxeles. Pero a lo mejor el juego que tienes en la cabeza se parece más a *Hollow Knight* que a *Celeste*: trazo de dibujo, formas suaves, nada de rejilla. ¿Hay que empezar de cero?
 
@@ -17,7 +17,7 @@ Team Cherry dibujó **todo el arte y la animación a mano en Photoshop**, frame 
 <figcaption>Un idle dibujado frame a frame: pocos dibujos, formas muy limpias y el movimiento justo para que el personaje esté vivo. © Team Cherry, imagen enlazada desde su <a href="https://www.teamcherry.com.au/introducing-hollow-knight">blog</a>. Uso con fines educativos.</figcaption>
 </figure>
 
-En [su blog](https://www.teamcherry.com.au/introducing-hollow-knight) cuentan que eligieron un estilo **casi monocromo a propósito**: al quitar detalle, cada enemigo, personaje y escenario nuevo se producía mucho más deprisa, y eso les permitió llenar el mundo de bichos distintos. Y en unos comentarios que recoge [80 Level](https://80.lv/articles/breakdown-hollow-knights-art-style), uno de sus desarrolladores explicaba que **el número de frames de cada animación lo marcó el presupuesto**, y que la mayoría de ataques son **un único frame de tajo seguido de su continuación**. Si vienes de la [animación de ataque](11-animacion-de-ataque.md), eso te suena: anticipación corta, golpe instantáneo y que el final haga el resto.
+En [su blog](https://www.teamcherry.com.au/introducing-hollow-knight) cuentan que eligieron un estilo **casi monocromo a propósito**: al quitar detalle, cada enemigo, personaje y escenario nuevo se producía mucho más deprisa, y eso les permitió llenar el mundo de bichos distintos. Y en unos comentarios que recoge [80 Level](https://80.lv/articles/breakdown-hollow-knights-art-style), uno de sus desarrolladores explicaba que **el número de frames de cada animación lo marcó el presupuesto**, y que la mayoría de ataques son **un único frame de tajo seguido de su continuación**. Si vienes de la [animación de ataque](09-animacion-de-ataque.md), eso te suena: anticipación corta, golpe instantáneo y que el final haga el resto.
 
 ## Diseñar un personaje que puedas animar
 
@@ -41,7 +41,7 @@ Un frame de pixel art lo vas puliendo píxel a píxel. Un frame dibujado **pasa 
 3. **Color plano.** Rellenas cada zona con su color base.
 4. **Luz y sombra.** Solo lo justo. En un estilo como el de *Hollow Knight*, casi nada.
 
-El truco está en **animar la acción completa en rough antes de limpiar un solo frame**. Igual que con los [fotogramas clave](08-principios-de-animacion.md#fotogramas-clave), reproduces los borradores, compruebas que la acción y el timing funcionan y solo entonces pasas a limpio. Limpiar un frame precioso que luego descubres que sobraba es de las cosas más tristes que le pueden pasar a un animador.
+El truco está en **animar la acción completa en rough antes de limpiar un solo frame**. Igual que con los [fotogramas clave](06-principios-de-animacion.md#fotogramas-clave), reproduces los borradores, compruebas que la acción y el timing funcionan y solo entonces pasas a limpio. Limpiar un frame precioso que luego descubres que sobraba es de las cosas más tristes que le pueden pasar a un animador.
 
 Si quieres ver cómo de sueltos pueden ser esos primeros dibujos, el museo ACMI de Melbourne expuso [los cuadernos de desarrollo de Hollow Knight](https://www.acmi.net.au/works/99982--hollow-knight-paper-sketchbook-a5-moleskine-red-cover/) de Ari Gibson: **todo empezó en un Moleskine**.
 
@@ -51,7 +51,7 @@ En animación tradicional se habla de animar **a unos** cuando cada dibujo dura 
 
 ¿Se nota? Mucho menos de lo que crees. La mayor parte de la animación clásica se hizo a doses, y en un videojuego el efecto es todavía más suave porque el ojo está pendiente de jugar. Reserva los unos para los momentos muy rápidos (un tajo, un impacto) y anima el resto a doses o incluso a treses.
 
-En el motor esto se traduce en algo que ya conoces del [timing](08-principios-de-animacion.md#timing): **no todos los frames tienen que durar lo mismo**. Dibuja menos y deja que cada dibujo aguante en pantalla el tiempo que necesita.
+En el motor esto se traduce en algo que ya conoces del [timing](06-principios-de-animacion.md#timing): **no todos los frames tienen que durar lo mismo**. Dibuja menos y deja que cada dibujo aguante en pantalla el tiempo que necesita.
 
 | Forma de animar | Dibujos por segundo (a 24 fps) | Cuándo usarla |
 |---|---|---|
@@ -67,14 +67,14 @@ Para evitarlo tienes dos aliados. El primero es tu [model sheet](../concept/hoja
 
 ## Escenarios por capas
 
-Los escenarios de *Hollow Knight* **se montan colocando piezas dibujadas** (rocas, columnas, raíces, plantas) en capas a distintas profundidades. Nada encaja en una rejilla, y por eso no se nota la repetición. Como esas capas viven en un espacio con profundidad, al mover la cámara cada una se desplaza a su ritmo y el [parallax](12-escenarios-2d.md#fondos-y-parallax) sale solo.
+Los escenarios de *Hollow Knight* **se montan colocando piezas dibujadas** (rocas, columnas, raíces, plantas) en capas a distintas profundidades. Nada encaja en una rejilla, y por eso no se nota la repetición. Como esas capas viven en un espacio con profundidad, al mover la cámara cada una se desplaza a su ritmo y el [parallax](10-escenarios-2d.md#fondos-y-parallax) sale solo.
 
 <figure markdown>
 ![Escena atmosférica de Hollow Knight](https://images.squarespace-cdn.com/content/v1/606d4deb4db8c15ea53b3624/1619052859725-2QOOV2LX2JMOHJ4ZRFM3/atmospheric_example_01_banner.gif){ loading=lazy }
 <figcaption>Capas de piezas dibujadas, niebla y partículas: la profundidad sale de apilar planos, sin ningún tile a la vista. © Team Cherry, imagen enlazada desde su <a href="https://www.teamcherry.com.au/introducing-hollow-knight">blog</a>. Uso con fines educativos.</figcaption>
 </figure>
 
-Ahora bien, el personaje necesita un suelo por el que andar y unas paredes con las que chocar, y eso **sigue siendo un conjunto de piezas que se repiten**. Tienes dos caminos. El primero es un **tileset dibujado**: las mismas reglas de [tilesets](12-escenarios-2d.md#tilesets-construir-con-piezas) que ya conoces (que encaje, que cubra todos los casos, con variantes), pero con piezas más grandes y trazo de dibujo. El segundo, en Unity, es el paquete **2D Sprite Shape**, que repite una textura dibujada a lo largo de una curva que trazas en el editor. Es muy cómodo para suelos orgánicos con cuestas y bordes irregulares. Sobre esa base jugable colocas la decoración libremente, en capas por delante y por detrás.
+Ahora bien, el personaje necesita un suelo por el que andar y unas paredes con las que chocar, y eso **sigue siendo un conjunto de piezas que se repiten**. Tienes dos caminos. El primero es un **tileset dibujado**: las mismas reglas de [tilesets](10-escenarios-2d.md#tilesets-construir-con-piezas) que ya conoces (que encaje, que cubra todos los casos, con variantes), pero con piezas más grandes y trazo de dibujo. El segundo, en Unity, es el paquete **2D Sprite Shape**, que repite una textura dibujada a lo largo de una curva que trazas en el editor. Es muy cómodo para suelos orgánicos con cuestas y bordes irregulares. Sobre esa base jugable colocas la decoración libremente, en capas por delante y por detrás.
 
 ## Qué cambia respecto al pixel art
 

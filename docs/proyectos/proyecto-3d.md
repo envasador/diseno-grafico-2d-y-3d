@@ -91,7 +91,7 @@ Crea los modelos a partir de tu concept breve. El orden recomendado es escenario
 
 **Animaciones:**
 
-- **Personaje:** al menos un ciclo completo (caminar, idle o ataque). Aplica lo que viste en los [principios de animación](../ut2/08-principios-de-animacion.md): poses clave primero, después interpolaciones y timing.
+- **Personaje:** al menos un ciclo completo (caminar, idle o ataque). Aplica lo que viste en los [principios de animación](../ut2/06-principios-de-animacion.md): poses clave primero, después interpolaciones y timing.
 - **Objeto secundario:** al menos una animación (una puerta, un cofre, una bandera, una rueda…).
 
 **Interpolaciones:** revisa las curvas en el Graph Editor. La interpolación lineal pura resulta mecánica; busca ease in y ease out en las transiciones importantes.

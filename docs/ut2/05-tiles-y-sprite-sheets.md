@@ -1,4 +1,4 @@
-# UT2.7 Tiles y sprite sheets
+# UT2.5 Tiles y sprite sheets
 
 Desde que creaste tu primer documento en Pyxel Edit tienes delante una rejilla de casillas, y la vas a seguir viendo por todas partes, porque en este programa todo gira alrededor de ella. Cada casilla es un tile, y entender para qué sirve es la llave de casi todo lo que harás en esta unidad: **con tiles construyes escenarios y con tiles construyes animaciones**.
 
@@ -15,7 +15,7 @@ Un **tileset** es un documento donde dibujas **piezas sueltas de escenario**: su
 <figcaption>Cada pieza del tileset ocupa un tile. Combinándolas se construye el escenario. Tileset © de su autor. Uso con fines educativos.</figcaption>
 </figure>
 
-La ventaja es enorme: **con unas pocas decenas de tiles bien diseñados montas niveles gigantes**, el juego ocupa menos memoria y cambiar un nivel es tan fácil como mover piezas. ¿La pega? Que los tiles **tienen que encajar entre sí sin que se noten las costuras**, y eso tiene su truco. Lo verás con calma en [escenarios 2D](12-escenarios-2d.md).
+La ventaja es enorme: **con unas pocas decenas de tiles bien diseñados montas niveles gigantes**, el juego ocupa menos memoria y cambiar un nivel es tan fácil como mover piezas. ¿La pega? Que los tiles **tienen que encajar entre sí sin que se noten las costuras**, y eso tiene su truco. Lo verás con calma en [escenarios 2D](10-escenarios-2d.md).
 
 ## Tiles para crear animaciones
 

@@ -1,4 +1,4 @@
-# UT2.8 Principios de animación
+# UT2.6 Principios de animación
 
 Puedes tener todos los frames de una animación perfectamente dibujados y que, al reproducirla, parezca rígida, lenta o sin vida. Frustrante, ¿verdad? La buena noticia es que **casi nunca es culpa del dibujo**. Lo que hace que un movimiento convenza depende de unas pocas decisiones: **qué poses eliges, cuántos frames pones entre ellas y cuánto dura cada una**.
 
